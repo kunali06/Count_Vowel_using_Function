@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       const countVowel=()=>{
+        let str=prompt("enter string");
+        str=str.toLowerCase();
+
+        let count=0;
+        for(let char of str){
+            if (char==="a" ||
+         char==="e" ||
+         char==="i" ||
+         char==="o" ||
+         char==="u")
+         {
+            count++;
+         }  
+        }
+        alert("number of vowel:"+count)
+       }
+         
+       countVowel();
+
+    </script>
+</body>
+</html>
